@@ -1,0 +1,807 @@
+{
+  "category": [
+    {
+      "cat_id": 1,
+      "cat_name": "Math",
+      "id": "8d8b"
+    },
+    {
+      "cat_id": 2,
+      "cat_name": "Coding Language",
+      "id": "139c"
+    },
+    {
+      "cat_id": 3,
+      "cat_name": "Science",
+      "id": "dfb5"
+    },
+    {
+      "cat_id": 4,
+      "cat_name": "English",
+      "id": "26df"
+    }
+  ],
+  "users": [
+    {
+      "email": "T@",
+      "name": "AdminEiei",
+      "password": "admin",
+      "bio": "I'm admin",
+      "role": "admin",
+      "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBWmqZ8Cs4AVnkei_AoaK-TVCokeEAkkrpTw&s",
+      "likeExam_Id": [],
+      "history": [],
+      "id": "0"
+    },
+    {
+      "email": "P@",
+      "name": "SuperProf",
+      "password": "p",
+      "bio": "Unde repellat amet quisquam maiores perferendis laboriosam ex asperiores reiciendis.\nRerum ipsum atque dolor ipsum nemo.",
+      "role": "professor",
+      "imageURL": "",
+      "likeExam_Id": [
+        "4",
+        "6",
+        "12",
+        "2",
+        "5"
+      ],
+      "history": [
+        {
+          "exam_id": 1,
+          "score": 4
+        }
+      ],
+      "id": "1"
+    },
+    {
+      "email": "S@",
+      "name": "StudyMan",
+      "password": "s",
+      "bio": "Ipsam distinctio temporibus corporis eaque itaque praesentium ipsam necessitatibus facere.",
+      "role": "student",
+      "imageURL": "",
+      "likeExam_Id": [
+        "4",
+        "17",
+        "2"
+      ],
+      "history": [
+        {
+          "exam_id": 6,
+          "score": 0
+        },
+        {
+          "exam_id": 1,
+          "score": 0
+        }
+      ],
+      "id": "2"
+    },
+    {
+      "email": "Santina87@hotmail.com",
+      "name": "Danny_test",
+      "password": "E3JjVI9rafgfvkP",
+      "bio": "fugit -> jill",
+      "role": "professor",
+      "imageURL": "",
+      "likeExam_Id": [],
+      "history": [
+        {
+          "exam_id": 1,
+          "score": 1
+        },
+        {
+          "exam_id": 2,
+          "score": 2
+        }
+      ],
+      "id": "4"
+    },
+    {
+      "id": "35da",
+      "email": "Test@tt",
+      "name": "Test",
+      "password": "tt",
+      "bio": "",
+      "role": "student",
+      "imageURL": "https://t1.blockdit.com/photos/2022/10/63384cac469024e2e47d007a_800x0xcover_PUamu6PN.jpg",
+      "history": [
+        {
+          "exam_id": 1,
+          "score": 4
+        }
+      ],
+      "likeExam_Id": []
+    },
+    {
+      "id": "72fd",
+      "email": "E@",
+      "name": "Eiei",
+      "password": "e",
+      "bio": "",
+      "role": "student",
+      "imageURL": "",
+      "history": [
+        {
+          "exam_id": 6,
+          "score": 1
+        }
+      ],
+      "likeExam_Id": [
+        "16"
+      ]
+    },
+    {
+      "id": "04ea",
+      "email": "R@",
+      "name": "Duck Jill",
+      "password": "r",
+      "bio": "ter",
+      "role": "student",
+      "imageURL": "https://www.kalmbachfeeds.com/cdn/shop/articles/two-white-ducks-in-grass.jpg?v=1706873608",
+      "history": [
+        {
+          "exam_id": 1,
+          "score": 1
+        },
+        {
+          "exam_id": 1,
+          "score": 1
+        },
+        {
+          "exam_id": 5,
+          "score": 2
+        },
+        {
+          "exam_id": 19,
+          "score": 1
+        }
+      ],
+      "likeExam_Id": [
+        "10",
+        "14",
+        "5"
+      ]
+    },
+    {
+      "id": "6617",
+      "email": "J@",
+      "name": "Fish",
+      "password": "j",
+      "bio": "",
+      "role": "professor",
+      "imageURL": "",
+      "history": [
+        {
+          "exam_id": 18,
+          "score": 0
+        },
+        {
+          "exam_id": 19,
+          "score": 1
+        }
+      ],
+      "likeExam_Id": [
+        "7",
+        "9"
+      ]
+    },
+    {
+      "id": "aa3a",
+      "email": "Q@",
+      "name": "QC",
+      "password": "q",
+      "bio": "",
+      "role": "student",
+      "imageURL": "",
+      "history": [],
+      "likeExam_Id": []
+    },
+    {
+      "id": "b05d",
+      "email": "H@",
+      "name": "hhh",
+      "password": "h",
+      "bio": "",
+      "role": "student",
+      "imageURL": "",
+      "history": [],
+      "likeExam_Id": []
+    },
+    {
+      "id": "c1b5",
+      "email": "F@",
+      "name": "fff",
+      "password": "f",
+      "bio": "",
+      "role": "professor",
+      "imageURL": "",
+      "history": [],
+      "likeExam_Id": []
+    },
+    {
+      "id": "db6e",
+      "email": "A@",
+      "name": "aaa",
+      "password": "a",
+      "bio": "",
+      "role": "student",
+      "imageURL": "",
+      "history": [],
+      "likeExam_Id": []
+    },
+    {
+      "id": "9934",
+      "email": "K@",
+      "name": "kk",
+      "password": "k",
+      "bio": "",
+      "role": "professor",
+      "imageURL": "",
+      "history": [],
+      "likeExam_Id": []
+    }
+  ],
+  "exams": [
+    {
+      "id": "1",
+      "ownerExam_id": 1,
+      "name": "Mathematics Fundamentals",
+      "description": "Test your mathematical skills.",
+      "category": "Math",
+      "likes": 3,
+      "papers": [
+        {
+          "id": 1,
+          "question": "Compute the sum of 2 + 1,000,000,000,000,000,000",
+          "options": [
+            {
+              "choice": "3",
+              "isCorrect": false
+            },
+            {
+              "choice": "1,000,000,000,000,000,002",
+              "isCorrect": true
+            },
+            {
+              "choice": "5",
+              "isCorrect": false
+            },
+            {
+              "choice": "1,000,000,000,000,000,000",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Identify which of the following numbers are prime:",
+          "options": [
+            {
+              "choice": "2",
+              "isCorrect": true
+            },
+            {
+              "choice": "4",
+              "isCorrect": false
+            },
+            {
+              "choice": "5",
+              "isCorrect": true
+            },
+            {
+              "choice": "9",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "question": "Calculate the square root of 16:",
+          "options": [
+            {
+              "choice": "2",
+              "isCorrect": false
+            },
+            {
+              "choice": "3",
+              "isCorrect": false
+            },
+            {
+              "choice": "4",
+              "isCorrect": true
+            },
+            {
+              "choice": "5",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "ownerExam_id": 1,
+      "name": "Programming Fundamentals",
+      "description": "Test your knowledge of programming languages.",
+      "category": "Coding Language",
+      "likes": 8,
+      "papers": [
+        {
+          "id": 1,
+          "question": "Identify which of the following are considered programming languages:",
+          "options": [
+            {
+              "choice": "Python",
+              "isCorrect": true
+            },
+            {
+              "choice": "HTML",
+              "isCorrect": false
+            },
+            {
+              "choice": "CSS",
+              "isCorrect": false
+            },
+            {
+              "choice": "Java",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Which programming language is primarily utilized for client-side web development?",
+          "options": [
+            {
+              "choice": "C++",
+              "isCorrect": false
+            },
+            {
+              "choice": "Java",
+              "isCorrect": false
+            },
+            {
+              "choice": "JavaScript",
+              "isCorrect": true
+            },
+            {
+              "choice": "Python",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "question": "In programming, what is the output type of a function that is declared with 'void' as its return type?",
+          "options": [
+            {
+              "choice": "Integer",
+              "isCorrect": false
+            },
+            {
+              "choice": "Boolean",
+              "isCorrect": false
+            },
+            {
+              "choice": "None",
+              "isCorrect": true
+            },
+            {
+              "choice": "String",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "ownerExam_id": 2,
+      "name": "Web Development Technologies",
+      "description": "Test your knowledge of web technologies.",
+      "category": "Coding Language",
+      "likes": 3,
+      "papers": [
+        {
+          "id": 1,
+          "question": "Identify which of the following technologies are classified as frontend languages or markup:",
+          "options": [
+            {
+              "choice": "HTML",
+              "isCorrect": true
+            },
+            {
+              "choice": "JavaScript",
+              "isCorrect": true
+            },
+            {
+              "choice": "Python",
+              "isCorrect": false
+            },
+            {
+              "choice": "CSS",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "What is the complete terminology for which CSS stands?",
+          "options": [
+            {
+              "choice": "Creative Style Sheets",
+              "isCorrect": false
+            },
+            {
+              "choice": "Cascading Style Sheets",
+              "isCorrect": true
+            },
+            {
+              "choice": "Computer Styling System",
+              "isCorrect": false
+            },
+            {
+              "choice": "Colorful Styling Sheets",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "question": "Identify which programming languages are commonly employed for server-side (backend) development:",
+          "options": [
+            {
+              "choice": "JavaScript (Node.js)",
+              "isCorrect": true
+            },
+            {
+              "choice": "Python",
+              "isCorrect": true
+            },
+            {
+              "choice": "PHP",
+              "isCorrect": true
+            },
+            {
+              "choice": "C++",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "ownerExam_id": 2,
+      "name": "Physics Principles",
+      "description": "Test your understanding of fundamental physics concepts.",
+      "category": "Science",
+      "likes": 6,
+      "papers": [
+        {
+          "id": 1,
+          "question": "What is the standard SI unit of force?",
+          "options": [
+            {
+              "choice": "Newton (N)",
+              "isCorrect": true
+            },
+            {
+              "choice": "Joule (J)",
+              "isCorrect": false
+            },
+            {
+              "choice": "Watt (W)",
+              "isCorrect": false
+            },
+            {
+              "choice": "Pascal (Pa)",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "Identify which of the following are classified as forms of energy in physics:",
+          "options": [
+            {
+              "choice": "Kinetic energy",
+              "isCorrect": true
+            },
+            {
+              "choice": "Potential energy",
+              "isCorrect": true
+            },
+            {
+              "choice": "Thermal energy",
+              "isCorrect": true
+            },
+            {
+              "choice": "Gravity energy",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "question": "What is the approximate value of acceleration due to gravity on Earth's surface?",
+          "options": [
+            {
+              "choice": "8.9 m/s²",
+              "isCorrect": false
+            },
+            {
+              "choice": "9.8 m/s²",
+              "isCorrect": true
+            },
+            {
+              "choice": "10.0 m/s²",
+              "isCorrect": false
+            },
+            {
+              "choice": "9.6 m/s²",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "ownerExam_id": 1,
+      "name": "English Language Assessment",
+      "description": "English language comprehension examination",
+      "category": "English",
+      "likes": 1,
+      "papers": [
+        {
+          "id": 2,
+          "question": "Select the grammatically correct option:",
+          "options": [
+            {
+              "choice": "The committee are discussing the matter.",
+              "isCorrect": false
+            },
+            {
+              "choice": "The committee is discussing the matter.",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "question": "Choose the correct word to complete the sentence: 'She ____ to the store yesterday.'",
+          "options": [
+            {
+              "choice": "go",
+              "isCorrect": false
+            },
+            {
+              "choice": "went",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "ownerExam_id": 1,
+      "name": "Mathematical Equations",
+      "description": "Examination of mathematical concepts",
+      "category": "Math",
+      "likes": 1,
+      "papers": [
+        {
+          "id": 2,
+          "question": "Identify the correct solution to the equation: 2x + 5 = 15",
+          "options": [
+            {
+              "choice": "x = 4",
+              "isCorrect": false
+            },
+            {
+              "choice": "x = 5",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "ownerExam_id": 1,
+      "name": "Discrete Mathematics",
+      "description": "Assessment of discrete mathematical concepts",
+      "category": "Math",
+      "likes": 1,
+      "papers": [
+        {
+          "id": 2,
+          "question": "In set theory, the symbol '∪' represents:",
+          "options": [
+            {
+              "choice": "Intersection",
+              "isCorrect": false
+            },
+            {
+              "choice": "Union",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "ownerExam_id": 1,
+      "name": "Scientific Theory",
+      "description": "Fundamental scientific concepts examination",
+      "category": "Science",
+      "likes": 1,
+      "papers": [
+        {
+          "id": 2,
+          "question": "The process by which plants convert light energy into chemical energy is called:",
+          "options": [
+            {
+              "choice": "Respiration",
+              "isCorrect": false
+            },
+            {
+              "choice": "Photosynthesis",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "ownerExam_id": 1,
+      "name": "Mathematical Reasoning",
+      "description": "Analytical mathematical problem-solving",
+      "category": "Math",
+      "likes": 0,
+      "papers": [
+        {
+          "id": 2,
+          "question": "If a triangle has angles measuring 30° and 60°, what is the measure of the third angle?",
+          "options": [
+            {
+              "choice": "80°",
+              "isCorrect": false
+            },
+            {
+              "choice": "90°",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "ownerExam_id": "1",
+      "name": "Programming Concepts",
+      "description": "Core programming fundamentals assessment",
+      "category": "Coding Language",
+      "likes": 0,
+      "papers": [
+        {
+          "id": 2,
+          "question": "Which data structure operates on the principle of 'Last In, First Out'?",
+          "options": [
+            {
+              "choice": "Queue",
+              "isCorrect": false
+            },
+            {
+              "choice": "Stack",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "ownerExam_id": "1",
+      "name": "Advanced Programming",
+      "description": "Examination of advanced programming concepts",
+      "category": "Coding Language",
+      "likes": 1,
+      "papers": [
+        {
+          "id": 2,
+          "question": "Which of the following is a type of inheritance in object-oriented programming?",
+          "options": [
+            {
+              "choice": "Multiple inheritance",
+              "isCorrect": true
+            },
+            {
+              "choice": "Dynamic inheritance",
+              "isCorrect": false
+            },
+            {
+              "choice": "Circular inheritance",
+              "isCorrect": false
+            },
+            {
+              "choice": "Procedural inheritance",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "ownerExam_id": "6617",
+      "name": "Mathematics Analysis",
+      "description": "Advanced mathematical concepts assessment",
+      "category": "Math",
+      "likes": 0,
+      "papers": [
+        {
+          "id": 2,
+          "question": "The derivative of f(x) = sin(x) with respect to x is:",
+          "options": [
+            {
+              "choice": "cos(x)",
+              "isCorrect": true
+            },
+            {
+              "choice": "-sin(x)",
+              "isCorrect": false
+            },
+            {
+              "choice": "tan(x)",
+              "isCorrect": false
+            },
+            {
+              "choice": "-cos(x)",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "ownerExam_id": "6617",
+      "name": "Programming Language Assessment",
+      "description": "Comprehensive evaluation of programming knowledge",
+      "category": "Coding Language",
+      "likes": 0,
+      "papers": [
+        {
+          "id": 2,
+          "question": "Which of the following is a statically typed programming language?",
+          "options": [
+            {
+              "choice": "Python",
+              "isCorrect": false
+            },
+            {
+              "choice": "JavaScript",
+              "isCorrect": false
+            },
+            {
+              "choice": "Java",
+              "isCorrect": true
+            },
+            {
+              "choice": "PHP",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
